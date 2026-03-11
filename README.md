@@ -1,5 +1,5 @@
 # 💫 About Me:
-Master’s graduate from Columbia Engineering with a background in Computer Science and Engineering. I have experience as an SDE at Amazon in Digital Payments and as an SDE Intern working on AWS Computer Vision, along with research in AI for neuroscience focused on behavior analysis using deep learning and video-based computer vision. My expertise spans backend development, data science, machine learning, LLMs, and computer vision. I’m a dependable, solutions-focused professional who enjoys tackling challenging projects and delivering impactful
+Hi! I’m a software engineer and AI practitioner with a Master’s in Computer Science from Columbia Engineering, specializing in Machine Learning. I previously worked as a Software Development Engineer at Amazon, building and operating large-scale cloud services used in production. My work spans backend engineering, data platforms, and applied machine learning, where I design systems that are reliable, scalable, and intelligent. I enjoy building end-to-end products—from data pipelines and APIs to ML models and cloud-native infrastructure. I’m passionate about creating AI-powered systems and backend platforms that turn complex data into impactful real-world applications.
 
 
 ## 🌐 Socials:
